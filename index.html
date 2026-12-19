@@ -952,60 +952,31 @@
             padding-inline: 25px;
         }
 
-        /* =========================================
-           FOOTER
-           ========================================= */
-
-        .footer {
-            border-top: 1px solid var(--border);
-        }
-
-        .footer-main {
-            min-height: 110px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 25px;
-        }
-
-        .footer-brand {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            color: var(--text-muted);
-            font-size: 0.83rem;
-        }
-
-        .footer-brand img {
-            width: 27px;
-            height: 27px;
-            object-fit: contain;
-            border-radius: 7px;
-        }
-
-        .footer-links {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 24px;
-        }
-
-        .footer-links a {
-            color: var(--text-muted);
-            font-size: 0.8rem;
-            transition: color 0.2s ease;
-        }
-
-        .footer-links a:hover {
-            color: var(--gold);
-        }
-
-        .footer-bottom {
-            padding: 18px 0;
-            border-top: 1px solid rgba(255, 255, 255, 0.05);
-            color: #666;
-            font-size: 0.75rem;
-            text-align: center;
-        }
+                <!-- =========================================
+             FOOTER
+             ========================================= -->
+        
+        <footer class="footer">
+            <div class="container footer-main">
+                <a class="footer-brand" href="#home">
+                    <img src="ico.ico" alt="" width="27" height="27">
+                    <span>Trace — Screen Drawing Overlay</span>
+                </a>
+        
+                <nav class="footer-links" aria-label="Footer navigation">
+                    <a href="#features">Features</a>
+                    <a href="#customisation">Customisation</a>
+                    <a href="#download">Get Trace</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                </nav>
+            </div>
+        
+            <div class="footer-bottom">
+                <div class="container">
+                    © <span id="currentYear"></span> Trace. All rights reserved.
+                </div>
+            </div>
+        </footer>
 
         /* =========================================
            SCROLL REVEAL ANIMATIONS
